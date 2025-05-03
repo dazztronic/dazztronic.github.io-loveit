@@ -1,0 +1,92 @@
+
+baseURL = "https://dazztronic.github.io/"
+theme = "LoveIt"
+title = "Dazztronic"
+
+# language code ["en", "zh-CN", "fr", "pl", ...]
+languageCode = 'en-us'
+
+defaultContentLanguage = 'en'
+[languages]
+  [languages.en]
+    disabled = false
+    languageCode = 'en'
+    languageDirection = ''
+    languageName = 'English'
+    title = 'Dazztronic'
+    weight = 0
+[languages.de]
+    disabled = false
+    languageCode = 'de'
+    languageDirection = ''
+    languageName = 'Deutsch'
+    title = 'Dazztronic'
+    weight = 0
+
+
+[outputs]
+  home = ['html', 'rss']
+  page = ['html']
+  rss = ['rss']
+  section = ['html', 'rss']
+  taxonomy = ['html', 'rss']
+  term = ['html', 'rss']
+
+# Menu config
+[menu]
+
+  [[menus.main]]
+    weight = 10
+    identifier = "posts"
+    # you can add extra information before the name (HTML format is supported), such as icons
+    pre = ""
+    # you can add extra information after the name (HTML format is supported), such as icons
+    post = ""
+    name = "Posts"
+    url = "/posts/"
+    # title will be shown when you hover on this menu link
+    title = "Posts"
+
+
+[[menu.main]]
+    identifier = "tags"
+    pre = ""
+    post = ""
+    name = "Tags"
+    url = "/tags/"
+    title = ""
+    weight = 20
+
+  [[menu.main]]
+    identifier = "categories"
+    pre = ""
+    post = ""
+    name = "Categories"
+    url = "/categories/"
+    title = ""
+    weight = 30
+
+# Markup related configuration in Hugo
+[markup]
+  # Syntax Highlighting (https://gohugo.io/content-management/syntax-highlighting)
+  [markup.highlight]
+    # false is a necessary configuration (https://github.com/dillonzq/LoveIt/issues/158)
+    noClasses = false
+
+# Theme parameters for LoveIt
+[params]
+  # Header title config
+  [params.header]
+    # Header title mode ["auto", "normal", "fixed"]
+    desktopMode = "fixed"
+    mobileMode = "auto"
+    # Header title config
+    [params.header.title]
+      # URL of the LOGO
+      # logo = "/images/logo.png"
+      # title name
+      name = "Dazztronic"
+      # you can add extra information before the name (HTML format is supported)
+      pre = ""
+      # you can add extra information after the name (HTML format is supported)
+      post = ""
