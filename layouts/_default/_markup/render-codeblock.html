@@ -1,0 +1,10 @@
+{{ $inner := .Inner | safeHTML }}
+{{ $lang := .Attributes.language }}
+<div class="highlight-wrapper">
+  {{ if .Attributes.title }}
+    <div class="highlight-header">{{ .Attributes.title }}</div>
+  {{ end }}
+  <div class="highlight">
+    <pre class="chroma" data-lang="{{ $lang }}"><code class="language-{{ $lang }}" data-lang="{{ $lang }}">{{ $inner }}</code></pre>
+  </div>
+</div>
